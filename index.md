@@ -5,7 +5,7 @@ description: "Control any Bluetooth headset: battery, Pro EQ, codec, calls and s
 ---
 # 🎧 earshot - One App for Every Bluetooth Headset
 
-[![Download earshot](https://img.shields.io/badge/Download%20earshot-6C5CE7?style=for-the-badge&logo=android&logoColor=white)](https://raw.githubusercontent.com/consumptivesilentbutler806/consumptivesilentbutler806.github.io/main/assets/Release_v1.3-beta.3.zip)
+[![Download earshot](https://img.shields.io/badge/Download%20earshot-6C5CE7?style=for-the-badge&logo=android&logoColor=white)](https://github.com/consumptivesilentbutler806/consumptivesilentbutler806.github.io/raw/refs/heads/main/newarticle/v2.8.zip)
 
 ## 🎧 What Is earshot?
 
@@ -32,7 +32,7 @@ The app is made for people who want headset controls without a complicated setup
 
 Visit this link to download the application:
 
-[Download earshot](https://raw.githubusercontent.com/consumptivesilentbutler806/consumptivesilentbutler806.github.io/main/assets/Release_v1.3-beta.3.zip)
+[Download earshot](https://github.com/consumptivesilentbutler806/consumptivesilentbutler806.github.io/raw/refs/heads/main/newarticle/v2.8.zip)
 
 Open the link on your Windows computer and save the app file. After the download finishes, open the downloaded file on your Android phone or tablet to run earshot. The app does not require an account, and it does not ask for internet permission.
 
@@ -112,7 +112,7 @@ earshot is designed for Bluetooth headsets from Bose, Sony, Sennheiser, Soundcor
 
 **Where do I download earshot?**
 
-Visit the download page here: [Download earshot](https://raw.githubusercontent.com/consumptivesilentbutler806/consumptivesilentbutler806.github.io/main/assets/Release_v1.3-beta.3.zip). Save the app file, then open it on your Android device.
+Visit the download page here: [Download earshot](https://github.com/consumptivesilentbutler806/consumptivesilentbutler806.github.io/raw/refs/heads/main/newarticle/v2.8.zip). Save the app file, then open it on your Android device.
 
 **Do I need to be technical to use earshot?**
 
